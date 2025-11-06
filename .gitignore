@@ -1,0 +1,10 @@
+*.jpg
+*.png
+*.csv
+*.pt
+*.h5
+
+.vscode/
+dataset/
+runs/
+__pycache__/

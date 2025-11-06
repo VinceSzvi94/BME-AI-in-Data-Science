@@ -1,0 +1,6 @@
+path: dataset/shapes
+train: images/train
+val: images/val
+
+nc: 3
+names: ['circle', 'square', 'triangle']
