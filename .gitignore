@@ -3,6 +3,7 @@
 *.csv
 *.pt
 *.h5
+*.pdf
 
 .vscode/
 dataset/
