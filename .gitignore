@@ -4,6 +4,7 @@
 *.pt
 *.h5
 *.pdf
+*.txt
 
 .vscode/
 dataset/
